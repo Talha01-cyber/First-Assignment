@@ -1,0 +1,337 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: #111318;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.page-width-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background-color: #3b5bfd;
+  color: #ffffff;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #111318;
+  border: 1.5px solid #e5e7eb;
+}
+
+.btn-outline:hover {
+  border-color: #111318;
+}
+
+.btn-block {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.site-header {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.site-header .page-width-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+
+.site-logo img {
+  width: 120px;
+  height: 40px;
+  border-radius: 6px;
+}
+
+.site-logo .logo-text-line {
+  line-height: 1.1;
+}
+
+.main-nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.main-nav-links a {
+  font-size: 15px;
+  color: #111318;
+  font-weight: 500;
+}
+
+
+.hero-section {
+  position: relative;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("assets/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 120px 24px;
+}
+
+.hero-heading {
+  font-size: 56px;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+
+.hero-heading .word-connect {
+  font-style: italic;
+  font-weight: 700;
+}
+
+.hero-subtext {
+  max-width: 640px;
+  margin: 0 auto 40px auto;
+  font-size: 17px;
+  color: #e6e6e6;
+}
+
+
+.speakers-section {
+  padding: 100px 24px;
+  text-align: center;
+}
+
+.section-heading {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 56px;
+}
+
+.speaker-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  text-align: left;
+}
+
+.speaker-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.speaker-photo {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.speaker-info {
+  padding: 20px 24px 28px 24px;
+}
+
+.speaker-topic-tag {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #3b5bfd;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.speaker-name {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.speaker-role {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+   .pricing-section {
+  padding: 100px 24px;
+  text-align: center;
+  background-color: #f8f9fb;
+}
+
+.pricing-subheading {
+  color: #6b7280;
+  margin-bottom: 56px;
+  margin-top: -30px;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  text-align: left;
+}
+
+.pricing-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* The middle "Pro" plan is the highlighted/dark one */
+.pricing-card.is-featured-plan {
+  background-color: #10182b;
+  color: #ffffff;
+  border: none;
+}
+
+.plan-name-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+.pricing-card.is-featured-plan .plan-name-label {
+  color: #9aa4c4;
+}
+
+.plan-price {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.plan-price-note {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.pricing-card.is-featured-plan .plan-price-note {
+  color: #9aa4c4;
+}
+
+.plan-feature-list {
+  margin-bottom: 28px;
+  flex-grow: 1;
+}
+
+.plan-feature-list li {
+  font-size: 14px;
+  padding: 8px 0;
+  border-top: 1px solid #e5e7eb;
+}
+
+.plan-feature-list li:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.pricing-card.is-featured-plan .plan-feature-list li {
+  border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+.schedule-section {
+  padding: 100px 24px;
+  text-align: center;
+}
+
+.schedule-day {
+  max-width: 720px;
+  margin: 0 auto 48px auto;
+  text-align: left;
+}
+
+.schedule-day:last-child {
+  margin-bottom: 0;
+}
+
+.schedule-day-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.schedule-row {
+  display: flex;
+  gap: 24px;
+  padding: 14px 0;
+  border-top: 1px solid #e5e7eb;
+}
+
+.schedule-time {
+  color: #3b5bfd;
+}
+
+.schedule-talk-title {
+  font-size: 15px;
+  color: #111318;
+}
+   .site-footer {
+  background-color: #10182b;
+  padding: 24px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.footer-copyright-text {
+  font-size: 13px;
+  align-items: center;
+  color: #9ca3af;
+}
+
+.footer-links {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-links a {
+  font-size: 13px;
+  color: #9ca3af;
+  text-decoration: none;
+}
