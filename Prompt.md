@@ -1,0 +1,1 @@
+okay on the pic there is something missing on that suggest me something relevant for this page 
